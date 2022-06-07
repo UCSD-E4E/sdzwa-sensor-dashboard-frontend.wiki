@@ -52,7 +52,7 @@ Login page resembles that of the registration page, without the name information
 
 ![image](https://user-images.githubusercontent.com/91349464/172273279-13de4360-f3a8-449c-82ba-b7e4a010d0e1.png)
 
-The dashboard page is designed to show each sensor seperately from one another, in a tiling pattern. This allows for an easy user interaction experience, and comparing data between sensors side by side if needed. From the dashboard page, a user may click on a sensor tile to visit that particular sensor's own page, or the add sensor tile, which would bring them to the add sensor page. Every time a user navigates to the dashboard page, a getAllSensors API call is made to check the database for sensors, and potentially remove or render deleted/new sensors accordingly. 
+The dashboard page is designed to show each sensor separately from one another, in a tiling pattern. This allows for an easy user interaction experience, and comparing data between sensors side by side if needed. From the dashboard page, a user may click on a sensor tile to visit that particular sensor's own page, or the add sensor tile, which would bring them to the add sensor page. Every time a user navigates to the dashboard page, a getAllSensors API call is made to check the database for sensors, and potentially remove or render deleted/new sensors accordingly. 
 
 ### Individual Sensor Page:
 
@@ -75,7 +75,9 @@ The following information is required from this page:
 
 ## Future Work
 
-Due to time constraints of the quarter, this is not a completely finished project, and there remains work to be done. Currently, our dashboard is utilizing data from sample data along with capabilities for an audio-player and video-player using different react player libraries. 
+Due to time constraints of the quarter, this is not a completely finished project, and there remains work to be done. 
+
+Currently, our dashboard is utilizing data from sample data along with capabilities for an audio-player and video-player using different react player libraries. The zoo's audio and video are of the RSTP stream format and would be live, so there is quite some work to be done to implement RSTP capabilities in the dashboard. We also did not gain access to any of the zoo's sensors, so integrating a real-life sensor into the frontend would be a huge step forward in development. 
 
 From the front-end perspective, there remains work to be done with regard to adding more types of visualizations. We are currently using the visx library for our sample data, but there is room to add any other type of data visualization to this project. We simply import these visualizations as a component and place these in the dashboard, so adding new ones would be as simple as adding a new component. 
 
