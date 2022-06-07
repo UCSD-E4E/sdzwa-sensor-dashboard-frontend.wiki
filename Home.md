@@ -22,3 +22,5 @@ Flexibility is the last of our primary design principles followed. Our web appli
 
 
 ## Pages
+
+![image](https://user-images.githubusercontent.com/38387168/172270292-c2141627-8fc5-4a29-89db-c1403b115995.png)
