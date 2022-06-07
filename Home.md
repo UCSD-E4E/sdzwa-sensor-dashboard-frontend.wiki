@@ -52,19 +52,20 @@ Login page resembles that of the registration page, without the name information
 
 ![image](https://user-images.githubusercontent.com/91349464/172273279-13de4360-f3a8-449c-82ba-b7e4a010d0e1.png)
 
-The dashboard page is designed to show each sensor seperately from one another, in a tiling pattern. This allows for an easy user interaction experience, and comparing data between sensors side by side if needed. From the dashboard page, a user may click on a sensor tile to visit that particular sensor's own page, or the add sensor tile, which would bring them to the add sensor page.
+The dashboard page is designed to show each sensor seperately from one another, in a tiling pattern. This allows for an easy user interaction experience, and comparing data between sensors side by side if needed. From the dashboard page, a user may click on a sensor tile to visit that particular sensor's own page, or the add sensor tile, which would bring them to the add sensor page. Every time a user navigates to the dashboard page, a getAllSensors API call is made to check the database for sensors, and potentially remove or render deleted/new sensors accordingly. 
 
 ### Individual Sensor Page:
 
 ![image](https://user-images.githubusercontent.com/91349464/172273294-819c891d-ea14-49ba-97d1-1b45daaf1907.png)
 
-The individual sensor page resembles its tile in the dashboard, with more information displayed below it. There is potential to add more information below the sensor, as the current display does not show all the information/metadata that our database currently stored. In addition to this, there is a potential extension of this page by adding a sensor health visualization at the bottom of the page to indicate if the sensor is healthy or not based upon communication metrics.
+The individual sensor page resembles its tile in the dashboard, with more information displayed below it. There is potential to add more information below the sensor, as the current display does not show all the information/metadata that our database currently stored. In addition to this, there is a potential extension of this page by adding a sensor health visualization at the bottom of the page to indicate if the sensor is healthy or not based upon communication metrics. The individual sensor page is capable of making editSensor and deleteSensor API calls, depending on the button pressed by the user.
 
 ### Add/Edit Sensor:
 
 ![image](https://user-images.githubusercontent.com/91349464/172273335-dc390883-3aa9-4cbc-b1f3-fefe2f21c472.png)
 
-The add and edit sensor pages are identical. Each sensor will have a unique ID in the database - adding a sensor generates a new ID, while editing a sensor simply uses the already in place ID. This page has a form with several options for a user to input information. This information serves an administrative purpose of describing the sensor as well as pointing the app to where the data needs to be retrieved from. The following information is required from this page:
+The add and edit sensor pages are identical. Each sensor will have a unique ID in the database - adding a sensor generates a new ID, while editing a sensor simply uses the already in place ID. This page has a form with several options for a user to input information. This information serves an administrative purpose of describing the sensor as well as pointing the app to where the data needs to be retrieved from. addSensor or editSensor API calls will propagate these changes into the database accordingly. 
+The following information is required from this page:
 
 * Sensor Name
 * Sensor Description
