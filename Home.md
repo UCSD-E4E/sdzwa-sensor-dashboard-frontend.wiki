@@ -23,10 +23,57 @@ Flexibility is the last of our primary design principles followed. Our web appli
 
 ## Pages
 
+### Overall System Diagram:
+
 ![image](https://user-images.githubusercontent.com/38387168/172270292-c2141627-8fc5-4a29-89db-c1403b115995.png)
 
+This diagram shows all the different pages within our React app, as can be seen in the Pages directory. All pages are loosely connected, requiring a token to complete any API calls. This token is granted at login or registration time by the backend, and signifies the session. This diagram also shows a  very high level of our API functionality, covering all basic CRUD operations and user authentication requirements. All pages are currently very simple, and can be extended easily.
+
+### Registration:
+
+![image](https://user-images.githubusercontent.com/91349464/172273179-0d1342d2-ed1c-4a35-9355-e0e33bffc731.png)
+
+The registration page requires basic user information:
+
+ * First name
+ * Last name
+ * Email Address
+ * Password
+
+All of this information is then passed to the backend via an API call, and securely stored.
+
+### Login:
+
+![image](https://user-images.githubusercontent.com/91349464/172273196-4883d688-ca2f-4232-ad89-d6c0e12bdee7.png)
+
+Login page resembles that of the registration page, without the name information. A simple API call is used to verify user identity and complete the login process if valid.
+
+### Dashboard:
+
+![image](https://user-images.githubusercontent.com/91349464/172273279-13de4360-f3a8-449c-82ba-b7e4a010d0e1.png)
+
+The dashboard page is designed to show each sensor seperately from one another, in a tiling pattern. This allows for an easy user interaction experience, and comparing data between sensors side by side if needed. From the dashboard page, a user may click on a sensor tile to visit that particular sensor's own page, or the add sensor tile, which would bring them to the add sensor page.
+
+### Individual Sensor Page:
+
+![image](https://user-images.githubusercontent.com/91349464/172273294-819c891d-ea14-49ba-97d1-1b45daaf1907.png)
+
+The individual sensor page resembles its tile in the dashboard, with more information displayed below it. There is potential to add more information below the sensor, as the current display does not show all the information/metadata that our database currently stored. In addition to this, there is a potential extension of this page by adding a sensor health visualization at the bottom of the page to indicate if the sensor is healthy or not based upon communication metrics.
+
+### Add/Edit Sensor:
+
+![image](https://user-images.githubusercontent.com/91349464/172273335-dc390883-3aa9-4cbc-b1f3-fefe2f21c472.png)
+
+The add and edit sensor pages are identical. Each sensor will have a unique ID in the database - adding a sensor generates a new ID, while editing a sensor simply uses the already in place ID. This page has a form with several options for a user to input information. This information serves an administrative purpose of describing the sensor as well as pointing the app to where the data needs to be retrieved from. The following information is required from this page:
+
+* Sensor Name
+* Sensor Description
+* Data Type
+* Data Source
+* Data URL (URI / Localized location works too) 
 
 ## Future Work
+
 Due to time constraints of the quarter, this is not a completely finished project, and there remains work to be done. Currently, our dashboard is utilizing data from sample data along with capabilities for an audio-player and video-player using different react player libraries. 
 
 From the front-end perspective, there remains work to be done with regard to adding more types of visualizations. We are currently using the visx library for our sample data, but there is room to add any other type of data visualization to this project. We simply import these visualizations as a component and place these in the dashboard, so adding new ones would be as simple as adding a new component. 
