@@ -24,3 +24,14 @@ Flexibility is the last of our primary design principles followed. Our web appli
 ## Pages
 
 ![image](https://user-images.githubusercontent.com/38387168/172270292-c2141627-8fc5-4a29-89db-c1403b115995.png)
+
+
+##Future Work
+Due to time constraints of the quarter, this is not a completely finished project, and there remains work to be done. Currently, our dashboard is utilizing data from sample data along with capabilities for an audio-player and video-player using different react player libraries. 
+
+From the front-end perspective, there remains work to be done with regard to adding more types of visualizations. We are currently using the visx library for our sample data, but there is room to add any other type of data visualization to this project. We simply import these visualizations as a component and place these in the dashboard, so adding new ones would be as simple as adding a new component. 
+
+There also remains work that was planned out for implementing a sensor health graph that would be placed on the individual sensor page. This graph may be implemented as a bar chart, with an hourly/daily/weekly report on whether the sensor is communicating/partially communicating/not communicating. To implement this chart, you would have to pull a bar chart from the visx or another library and transfer data from the back end into that chart. Currently, there is no backend support for this data, but that may be added very easily.
+
+There will always be work to be done from a design and user experience perspective, but there are currently no plans for any changes in these regards.
+
